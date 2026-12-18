@@ -1,0 +1,199 @@
+{
+  "qcm": {
+    "_name": "MDC - 092 Les incidents de sûreté",
+    "_type": "qcmcam2",
+    "_questionsList": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "_id": 1,
+    "_uniqueId": "2c3f399c-fd07-466d-a8cb-bfe5364eb2af",
+    "_coloredAnswers": false,
+    "_colors": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "_vignette": "",
+    "_questions": [],
+    "_sectionId": 0,
+    "_markdownSource": ""
+  },
+  "type": "qcmcam2",
+  "questions": [
+    {
+      "_content": "<p><img class=\"image_resized image-style-align-left\" style=\"aspect-ratio:1280/892;width:29.46%;\" src=\"https://media.plickers.com/image/upload/c_limit,dpr_2,h_900,w_900/f_auto,q_auto/182e0aa5942c4784b4dd85238d93d8a0\" width=\"1280\" height=\"892\"></p><p><strong>En quoi consiste la règle des 3 P dans le cadre d'un colis suspect ?</strong></p>",
+      "_source": "",
+      "_type": "text",
+      "_answers": [
+        {
+          "_content": "<p>Proscrire Protéger Partir</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Proscrire Pas toucher Prévenir</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Positionner Placer Provenir</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Proscrire Protéger Prévenir</p>",
+          "_isCorrect": true,
+          "_color": ""
+        }
+      ],
+      "_displayMode": "classic",
+      "_shuffleMode": true,
+      "_multipleAnswerMode": false,
+      "_timedMode": false,
+      "_duration": 0,
+      "_textSize": 1,
+      "_id": 1,
+      "_uniqueId": "722338b7-e1e2-4cb4-9d2d-00462260f536"
+    },
+    {
+      "_content": "<p><img class=\"image-style-align-left\" src=\"https://media.plickers.com/image/upload/e_contrast:63/e_saturation:18/e_brightness_hsb:20/c_limit,dpr_2,h_900,w_900/f_auto,q_auto/2fc84699f35147535f189d2edab4de77\" width=\"279\" height=\"175\">Vous apercevez une porte frontière ouverte à votre passage.</p><p>Quel sera votre réaction ?</p>",
+      "_source": "",
+      "_type": "text",
+      "_answers": [
+        {
+          "_content": "<p>Alerter l’EAe et votre hiérarchie en appliquant les consignes et gardienner l’endroit en attendant l’arrivée du personnel de l’EAe</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Poser un plot devant la porte et continuer ma route</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Si mélange de flux ou suspicion d’intrusion alerter les SCE</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Réponses A + C</p>",
+          "_isCorrect": true,
+          "_color": ""
+        }
+      ],
+      "_displayMode": "classic",
+      "_shuffleMode": true,
+      "_multipleAnswerMode": false,
+      "_timedMode": false,
+      "_duration": 0,
+      "_textSize": 1,
+      "_id": 2,
+      "_uniqueId": "6086f029-82ec-42e0-b2fa-58fa5164169c"
+    },
+    {
+      "_content": "<p><img class=\"image_resized image-style-align-left\" style=\"aspect-ratio:1224/1632;width:29.14%;\" src=\"https://media.plickers.com/image/upload/c_limit,dpr_2,h_900,w_900/f_auto,q_auto/eb9a7f5a126f9d9f90c8dacc850b48d5\" width=\"1224\" height=\"1632\"></p><p>Cette situation dans la zone d'enregistrement à l'aéroport aura un impact important sur l’exploitation de l’aéroport et les mesures de sûreté mises en œuvre sur les PIF. Est-il un incident de sûreté ?</p>",
+      "_source": "",
+      "_type": "text",
+      "_answers": [
+        {
+          "_content": "<p>Oui car les opérations d'IF seront impactées</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Non mais nécessitera un rapport d'incident</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Non il ne s'agit pas d'incident de sûreté car la sûreté n'est pas impactée</p>",
+          "_isCorrect": true,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Aucune des réponses</p>",
+          "_isCorrect": false,
+          "_color": ""
+        }
+      ],
+      "_displayMode": "classic",
+      "_shuffleMode": true,
+      "_multipleAnswerMode": false,
+      "_timedMode": false,
+      "_duration": 0,
+      "_textSize": 1,
+      "_id": 3,
+      "_uniqueId": "0c0cca43-a69b-4408-b064-b4ca52ca5c62"
+    },
+    {
+      "_content": "<p><img class=\"image_resized image-style-align-left\" style=\"aspect-ratio:1680/1581;width:24.37%;\" src=\"https://media.plickers.com/image/upload/c_limit,dpr_2,h_900,w_900/f_auto,q_auto/4c0712d5b48b214f763f0ed1aa20e834\" width=\"1680\" height=\"1581\">Ici un ADS qui porte de manière apparente son Titre de Circulation Aéroportuaire (TCA). S’il est en ZSAR, cette situation est des plus conforme. Côté ville, le port du TCA non apparent est-il un incident de sûreté?</p>",
+      "_source": "",
+      "_type": "text",
+      "_answers": [
+        {
+          "_content": "<p>Le TCA est obligatoire aussi en zone côté ville, donc, s'il n'est pas apparent, c'est un incident de sûreté</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Il n'y a pas d'incident de sûreté, mais le port apparent du TCA coté ville reste obligatoire</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Il n'y a pas d'incident sûreté car le port apparent du TCA est obligatoire qu'en ZSAR</p>",
+          "_isCorrect": true,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Aucune des réponses</p>",
+          "_isCorrect": false,
+          "_color": ""
+        }
+      ],
+      "_displayMode": "classic",
+      "_shuffleMode": true,
+      "_multipleAnswerMode": false,
+      "_timedMode": false,
+      "_duration": 0,
+      "_textSize": 1,
+      "_id": 4,
+      "_uniqueId": "e9fa429d-13c6-479d-9d05-1ad74fa61986"
+    },
+    {
+      "_content": "<p><img class=\"image_resized image-style-align-left\" style=\"aspect-ratio:686/680;width:32.36%;\" src=\"https://media.plickers.com/image/upload/c_crop,h_680,w_686,x_0,y_0/e_saturation:87/e_brightness_hsb:25/h_86,l_resources:white_cover,w_1,x_342,y_8/c_limit,dpr_2,h_900,w_900/f_auto,q_auto/2f5bec908f0b97b6184c580767a034bd\" width=\"686\" height=\"680\">Lors de votre ronde, vous apercevez un intrus qui s'apprête à franchir les grilles pour s'introduire dans la piste de l'aéroport. Quelle est la réaction la plus appropriée ?</p>",
+      "_source": "",
+      "_type": "text",
+      "_answers": [
+        {
+          "_content": "<p>Je maitrise la personne en attendant l'arrivée des SCE</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Je me bat avec la personne afin de l'empêcher à s'introduire dans l'aéroport</p>",
+          "_isCorrect": false,
+          "_color": ""
+        },
+        {
+          "_content": "<p>Je ne fais rien et je m'éloigne car elle peut-être armée</p>",
+          "_isCorrect": true,
+          "_color": ""
+        }
+      ],
+      "_displayMode": "classic",
+      "_shuffleMode": true,
+      "_multipleAnswerMode": false,
+      "_timedMode": false,
+      "_duration": 0,
+      "_textSize": 1,
+      "_id": 5,
+      "_uniqueId": "313a2288-b3ed-4d48-b6a7-d5288deafdd5"
+    }
+  ]
+}
